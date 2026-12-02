@@ -1,5 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}.channel-note{margin:10px 0 0;font-size:.95em;opacity:.85}
-</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>USx</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -75,6 +74,15 @@ section.block{padding-block:48px;border-top:1px solid var(--line)}
 .row h3{font-size:19px;font-weight:800}
 .row .sub{color:var(--soft);font-size:15px}
 .row .st{font-size:13px;font-weight:700;color:var(--soft);white-space:nowrap}
+
+.past{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.pe{display:grid;gap:8px;align-content:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;text-decoration:none;color:inherit}
+.pe .pd{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.pe h3{font-size:21px;font-weight:900;line-height:1.1}
+.pe p{margin:0;color:var(--soft);font-size:15px}
+.pe .go{font-weight:700;color:var(--x);font-size:15px}
+a.pe:hover{border-color:var(--x)}
+a.pe:focus-visible{outline:3px solid var(--x);outline-offset:2px}
 
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
 .step{border-top:3px solid var(--x);padding-top:16px}
@@ -154,14 +162,6 @@ footer{padding-block:8px 40px;color:var(--soft);font-size:14px;display:flex;just
     <div class="bh"><div><div class="eyebrow">Apply now</div><h2>Open opportunities</h2></div></div>
     <div class="open">
       <article class="opp">
-        <span class="status">Open now · Tue 10 Nov</span>
-        <h3>BRILLIANT Festival</h3>
-        <div class="meta"><span><b>10 Nov</b>, 8am to around 4pm</span><span>Exhibition Centre Liverpool</span><span>Own travel</span></div>
-        <p>Join the Salford content team at the UK's largest STEAM education festival. Capture the day, edit it fast and get it out across social channels.</p>
-        <div class="roles"><span>Capture</span><span>Create</span><span>Distribute</span></div>
-        <div class="links"><a class="btn main" href="brilliant.html">See the call-out →</a></div>
-      </article>
-      <article class="opp">
         <span class="status weekly">Every Thursday</span>
         <h3>Venture Café Manchester</h3>
         <div class="meta"><span><b>Thursdays from 5pm</b></span><span>Manchester</span><span>Free</span></div>
@@ -172,35 +172,27 @@ footer{padding-block:8px 40px;color:var(--soft);font-size:14px;display:flex;just
           <a class="btn" href="https://venturecafemanchester.org/connect-with-innovators/get-involved/become-an-ambassador/" target="_blank" rel="noopener">Become an ambassador</a>
         </div>
       </article>
-      <article class="opp">
-        <span class="status">Call live</span>
-        <h3>BEYOND Conference</h3>
-        <div class="meta"><span><b>23–25 Nov 2026</b></span><span>Details to follow</span></div>
-        <p>Research and innovation in the creative industries. Read the call-out, register your interest, and we'll contact you with the details as they're confirmed.</p>
-        <div class="links"><a class="btn main" href="beyond.html">See the call-out →</a><a class="btn" href="https://tally.so/r/X5LKoY" target="_blank" rel="noopener">Register interest</a></div>
-      </article>
-      <article class="opp">
-        <span class="status">Call live · closes 22 Oct</span>
-        <h3>Green Careers Mission</h3>
-        <div class="meta"><span><b>Wed 11 Nov</b>, 9am to 5pm</span><span>University of Salford</span><span>Free lunch</span></div>
-        <p>Work with students from across Greater Manchester's universities on sustainability challenges set by regional organisations, linked to the GM Environment Plan. Open to students on any course and at any level, with networking with employers seeking green-minded graduates.</p>
-        <div class="roles"><span>Tackle real issues</span><span>Network with employers</span><span>Employability</span></div>
-        <div class="links"><a class="btn main" href="https://forms.cloud.microsoft/pages/responsepage.aspx?id=QCm1Zbb0vUGDPTAz7Lz24XLyOe8BJzxOl0YpzXukO55UM0VNQ0xJVDQyN0ZZM1YzS1I5Mk9RSERRNy4u&amp;route=shorturl" target="_blank" rel="noopener">Express interest by 22 Oct →</a></div>
-      </article>
     </div>
   </section>
 
   <section class="block" id="soon">
     <div class="bh"><div><div class="eyebrow">Register with USx to hear first</div><h2>Coming up</h2></div></div>
     <div class="soon">
-      <div class="row"><div class="d">11 Nov<small>2026 · 9am to 5pm</small></div><div><h3>Green Careers Mission</h3><div class="sub">A Greater Manchester student challenge at the University of Salford: work with students from across the region's universities on sustainability problems set by regional organisations, linked to the GM Environment Plan. Open to students on any course and at any level. Includes a free lunch and networking with employers seeking green-minded graduates. <b>Express interest by 22 October.</b> A more detailed application follows closer to the date. <a href="https://forms.cloud.microsoft/pages/responsepage.aspx?id=QCm1Zbb0vUGDPTAz7Lz24XLyOe8BJzxOl0YpzXukO55UM0VNQ0xJVDQyN0ZZM1YzS1I5Mk9RSERRNy4u&amp;route=shorturl" target="_blank" rel="noopener">Express interest on the organiser's form →</a></div></div><span class="st">Call live · closes 22 Oct</span></div>
-      <!--APPROVED:START--><span class="st">Open</span></div>
+      <!--APPROVED:START-->
       <div class="row"><div class="d">Thursdays<small>from 22 Oct 2026</small></div><div><h3>Venture Café Manchester Thursdays</h3><div class="sub">Details to follow. <a href="https://tally.so/r/bZVylZ?opportunity=gateway" target="_blank" rel="noopener">Register interest →</a></div></div><span class="st">Open</span></div>
-      <div class="row"><div class="d">10 Nov<small>2026</small></div><div><h3>BRILLIANT Festival</h3><div class="sub">Details to follow. <a href="https://tally.so/r/bZVylZ?opportunity=gateway" target="_blank" rel="noopener">Register interest →</a></div></div><span class="st">Open</span></div>
-      <div class="row"><div class="d">23–25 Nov<small>2026</small></div><div><h3>BEYOND Conference</h3><div class="sub">Details to follow. <a href="https://tally.so/r/bZVylZ?opportunity=gateway" target="_blank" rel="noopener">Register interest →</a></div></div><span class="st">Open</span></div>
       <div class="row"><div class="d">13 May<small>2027</small></div><div><h3>Business of Science Conference</h3><div class="sub">Details to follow. <a href="https://tally.so/r/bZVylZ?opportunity=gateway" target="_blank" rel="noopener">Register interest →</a></div></div><span class="st">Open</span></div>
       <div class="row"><div class="d">July<small>2027</small></div><div><h3>UK Streamer and Creator Awards</h3><div class="sub">Date to be confirmed. <a href="https://tally.so/r/bZVylZ?opportunity=gateway" target="_blank" rel="noopener">Register interest →</a></div></div><span class="st">Open</span></div>
       <!--APPROVED:END-->
+    </div>
+  </section>
+
+  <section class="block" id="past">
+    <div class="bh"><div><div class="eyebrow">What USx students have done</div><h2>Past events</h2></div></div>
+    <div class="past">
+      <a class="pe" href="beyond.html"><span class="pd">23–25 Nov 2026</span><h3>BEYOND Conference</h3><p>University of Salford students at the BEYOND Conference.</p><span class="go">See the event →</span></a>
+      <a class="pe" href="green-careers.html"><span class="pd">11 Nov 2026</span><h3>Green Careers Mission</h3><p>A Greater Manchester student challenge on sustainability, run with the region's universities.</p><span class="go">See the event →</span></a>
+      <a class="pe" href="brilliant.html"><span class="pd">10 Nov 2026</span><h3>BRILLIANT Festival</h3><p>Salford's student content team at the UK's largest STEAM education festival, Exhibition Centre Liverpool.</p><span class="go">See the event →</span></a>
+      <a class="pe" href="hcd.html"><span class="pd">20–21 Oct 2026</span><h3>Healthy City Design Congress</h3><p>Student volunteers at an international congress on healthier cities, The Lowry, MediaCity.</p><span class="go">See the event →</span></a>
     </div>
   </section>
 
